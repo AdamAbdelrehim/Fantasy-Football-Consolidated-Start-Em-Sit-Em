@@ -1,0 +1,86 @@
+{
+    "links": [
+        { "position": "QB", "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-13-start-em-sit-em-sam-darnold-soldifies-seahawks-qb1-vs-cowboys/" },
+        { "position": "RB", "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-13-start-em-sit-em-sam-darnold-soldifies-seahawks-qb1-vs-cowboys/" },
+        { "position": "WR", "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-13-start-em-sit-em-sam-darnold-soldifies-seahawks-qb1-vs-cowboys/" },
+        { "position": "TE", "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-13-start-em-sit-em-sam-darnold-soldifies-seahawks-qb1-vs-cowboys/" },
+        { "position": "DST", "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-13-start-em-sit-em-sam-darnold-soldifies-seahawks-qb1-vs-cowboys/" },
+        { "position": "K", "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-13-start-em-sit-em-sam-darnold-soldifies-seahawks-qb1-vs-cowboys/" }
+    ],
+    "qb": [
+        { "name": "Sam Darnold", "opponent": "DAL", "recommendation": "Start of the Week" },
+        { "name": "C.J. Stroud", "opponent": "@PIT", "recommendation": "Start" },
+        { "name": "Jordan Love", "opponent": "@NO", "recommendation": "Start" },
+        { "name": "Jared Goff", "opponent": "@ATL", "recommendation": "Start" },
+        { "name": "Cam Ward", "opponent": "WAS", "recommendation": "Start" },
+        { "name": "Caleb Williams", "opponent": "JAC", "recommendation": "Start" },
+        { "name": "Joe Milton III", "opponent": "@ARI", "recommendation": "Sleeper" },
+        { "name": "Mac Jones", "opponent": "@NYG", "recommendation": "Sleeper" },
+        { "name": "Matthew Stafford", "opponent": "KC", "recommendation": "Sit" },
+        { "name": "Bo Nix", "opponent": "MIA", "recommendation": "Sit" },
+        { "name": "Kirk Cousins", "opponent": "CAR", "recommendation": "Sit" },
+        { "name": "J.J. McCarthy", "opponent": "SF", "recommendation": "Sit" },
+        { "name": "Bryce Young", "opponent": "@MIN", "recommendation": "Bust Alert" }
+    ],
+    "rb": [
+        { "name": "Ollie Gordon II", "opponent": "@DEN", "recommendation": "Start" },
+        { "name": "Zach Charbonnet", "opponent": "DAL", "recommendation": "Start" },
+        { "name": "Rhamondre Stevenson", "opponent": "BUF", "recommendation": "Start" },
+        { "name": "Omarion Hampton", "opponent": "@TB", "recommendation": "Start" },
+        { "name": "Jacory Croskey-Merritt", "opponent": "@TEN", "recommendation": "Start" },
+        { "name": "Will Shipley", "opponent": "@ARI", "recommendation": "Sleeper" },
+        { "name": "Travis Etienne Jr.", "opponent": "GB", "recommendation": "Sleeper" },
+        { "name": "Aaron Jones Sr.", "opponent": "CAR", "recommendation": "Sleeper" },
+        { "name": "Jordan Mason", "opponent": "CAR", "recommendation": "Sleeper" },
+        { "name": "Samaje Perine", "opponent": "@CLE", "recommendation": "Sleeper" },
+        { "name": "Ameer Abdullah", "opponent": "@CHI", "recommendation": "Sleeper" },
+        { "name": "Cam Skattebo", "opponent": "SF", "recommendation": "Sit" },
+        { "name": "Quinshon Judkins", "opponent": "CIN", "recommendation": "Sit" },
+        { "name": "David Montgomery", "opponent": "@PIT", "recommendation": "Sit" },
+        { "name": "Kyle Monangai", "opponent": "JAC", "recommendation": "Sit" },
+        { "name": "Emmett Johnson", "opponent": "@LAR", "recommendation": "Bust Alert" }
+    ],
+    "wr": [
+        { "name": "Stefon Diggs", "opponent": "@TEN", "recommendation": "Start" },
+        { "name": "Rome Odunze", "opponent": "JAC", "recommendation": "Start" },
+        { "name": "Jakobi Meyers", "opponent": "@CHI", "recommendation": "Start" },
+        { "name": "DJ Moore", "opponent": "@NE", "recommendation": "Start" },
+        { "name": "Emeka Egbuka", "opponent": "LAC", "recommendation": "Start" },
+        { "name": "Jaylen Waddle", "opponent": "MIA", "recommendation": "Sleeper" },
+        { "name": "KC Concepcion", "opponent": "CIN", "recommendation": "Sleeper" },
+        { "name": "Konata Mumpfield", "opponent": "KC", "recommendation": "Sleeper" },
+        { "name": "Cooper Kupp", "opponent": "DAL", "recommendation": "Sleeper" },
+        { "name": "Keenan Allen", "opponent": "@NYG", "recommendation": "Sleeper" },
+        { "name": "Caleb Douglas", "opponent": "@DEN", "recommendation": "Sit" },
+        { "name": "Jordyn Tyson", "opponent": "GB", "recommendation": "Sit" },
+        { "name": "Josh Downs", "opponent": "@LAR", "recommendation": "Sit" },
+        { "name": "Marvin Harrison Jr.", "opponent": "@PIT", "recommendation": "Sit" },
+        { "name": "Jalen Coker", "opponent": "@MIN", "recommendation": "Bust Alert" }
+    ],
+    "te": [
+        { "name": "T.J. Hockenson", "opponent": "CAR", "recommendation": "Start" },
+        { "name": "Sam LaPorta", "opponent": "@ATL", "recommendation": "Start" },
+        { "name": "Chig Okonkwo", "opponent": "@TEN", "recommendation": "Start" },
+        { "name": "Tyler Higbee", "opponent": "KC", "recommendation": "Sleeper" },
+        { "name": "Mike Gesicki", "opponent": "@CLE", "recommendation": "Sleeper" },
+        { "name": "Greg Dulcich", "opponent": "@DEN", "recommendation": "Sleeper" },
+        { "name": "Darren Waller", "opponent": "@MIN", "recommendation": "Sit" },
+        { "name": "Pat Freiermuth", "opponent": "HOU", "recommendation": "Sit" },
+        { "name": "Dalton Schultz", "opponent": "@PIT", "recommendation": "Sit" },
+        { "name": "Dalton Kincaid", "opponent": "@NE", "recommendation": "Bust Alert" }
+    ],
+    "dst": [
+        { "name": "Eagles", "opponent": "@ARI", "recommendation": "Start" },
+        { "name": "Buccaneers", "opponent": "LAC", "recommendation": "(Sleeper)" },
+        { "name": "Packers", "opponent": "@NO", "recommendation": "(Sleeper)" },
+        { "name": "Bengals", "opponent": "@CLE", "recommendation": "(Sleeper)" },
+        { "name": "Jaguars", "opponent": "@CHI", "recommendation": "Sit" }
+    ],
+    "k": [
+        { "name": "Jason Myers", "opponent": "DAL", "recommendation": "Start" },
+        { "name": "Chase McLaughlin", "opponent": "LAC", "recommendation": "(Sleeper)" },
+        { "name": "Chris Boswell", "opponent": "HOU", "recommendation": "(Sleeper)" },
+        { "name": "Jake Elliott", "opponent": "@ARI", "recommendation": "(Sleeper)" },
+        { "name": "Dominic Zvada", "opponent": "SF", "recommendation": "Sit" }
+    ]
+}
